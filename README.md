@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hi, I'm Mohammed Aymane Fahssi 👋</h1>
+  <h1>Hi, I'm Aymane Fahssi 👋</h1>
   <h3>M.S. in Data Science & Big Data | AI & ML Engineer | Computer Vision</h3>
   <p>Casablanca, Morocco </p>
 </div>
