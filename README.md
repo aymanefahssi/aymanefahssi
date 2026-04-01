@@ -1,6 +1,5 @@
 <div align="center">
   <img src="https://tenor.com/m0K7DwVKGTw.gif" width="400" alt="Samurai Jack" />
-
   <h1>Hi, I'm Aymane Fahssi </h1>
   <h3>M.S. in Data Science & Big Data | AI & ML Engineer | Computer Vision</h3>
   <p>Casablanca, Morocco </p>
@@ -38,6 +37,6 @@ I am an AI/ML Engineer and Data Scientist passionate about building intelligent 
 
 ### Let's Connect!
 <div align="center">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="[https://linkedin.com/in/YOUR_LINKEDIN_URL](https://www.linkedin.com/in/aymane-fahssi-416a7a2b3/)"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:YOUR_EMAIL_ADDRESS"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
