@@ -1,23 +1,25 @@
 <div align="center">
-  <h1>Hi, I'm Aymane Fahssi 👋</h1>
+  <img src="https://tenor.com/m0K7DwVKGTw.gif" width="400" alt="Samurai Jack" />
+
+  <h1>Hi, I'm Aymane Fahssi </h1>
   <h3>M.S. in Data Science & Big Data | AI & ML Engineer | Computer Vision</h3>
   <p>Casablanca, Morocco </p>
 </div>
 
 <br/>
 
-### 👨‍💻 About Me
+### About Me
 
 I am an AI/ML Engineer and Data Scientist passionate about building intelligent systems and diving deep into complex "computer stuff." I specialize in bridging the gap between raw data and deployable technology, with a strong focus on computer vision and predictive modeling.
 
-- 🎓 **Education:** M.S. in Data Science and Big Data.
-- 🔭 **Current Focus:** Developing scalable AI solutions and smart city technologies.
-- 💡 **Core Interests:** Machine Learning Architecture, AI Engineer, Computer Vision, Big Data pipelines, and Open-Source Software.
-- ⚙️ **My Approach:** I believe in writing clean, efficient code and building systems that solve real-world problems. 
+-  **Education:** M.S. in Data Science and Big Data.
+- **Current Focus:** Developing scalable AI solutions and smart city technologies.
+- **Core Interests:** Machine Learning Architecture, AI Engineer, Computer Vision, Big Data pipelines, and Open-Source Software.
+- **My Approach:** I believe in writing clean, efficient code and building systems that solve real-world problems. 
 
 ---
 
-### 🛠️ The Tech Stack
+### The Tech Stack
 
 **Machine Learning & Data Science:**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -34,7 +36,7 @@ I am an AI/ML Engineer and Data Scientist passionate about building intelligent 
 
 ---
 
-### 📫 Let's Connect!
+### Let's Connect!
 <div align="center">
   <a href="https://linkedin.com/in/YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:YOUR_EMAIL_ADDRESS"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
